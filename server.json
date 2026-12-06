@@ -211,6 +211,11 @@
               "additionalProperties": false
             }
           }
+        ],
+        "topics": [
+          "exchange-rates",
+          "currency-conversion",
+          "finance"
         ]
       }
     }
