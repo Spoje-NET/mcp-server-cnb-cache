@@ -1,3 +1,9 @@
+mcp-server-cnb-cache (0.1.1) trixie; urgency=low
+
+  * Ship the AppStream icon so catalogs such as mcprack can display it.
+
+ -- Vítězslav Dvořák <info@vitexsoftware.cz>  Fri, 18 Dec 2026 12:00:00 +0100
+
 mcp-server-cnb-cache (0.1.0) trixie; urgency=low
 
   * Initial release: get_rate, list_currencies, convert_amount,

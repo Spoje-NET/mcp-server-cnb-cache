@@ -9,10 +9,11 @@
   <description>
     <p>Model Context Protocol server exposing CNB daily exchange rates, conversions and rate history, read from a cnb-cache instance, to AI assistants.</p>
   </description>
+  <icon type="stock">cz.vitexsoftware.mcp-server-cnb-cache</icon>
   <url type="homepage">https://github.com/Spoje-NET/mcp-server-cnb-cache</url>
   <url type="vcs-browser">https://github.com/Spoje-NET/mcp-server-cnb-cache</url>
   <url type="bugtracker">https://github.com/Spoje-NET/mcp-server-cnb-cache/issues</url>
   <content_rating type="oars-1.1"/>
   <provides><binary>mcp-server-cnb-cache</binary></provides>
-  <releases><release version="0.1.0" date="2026-11-16"/></releases>
+  <releases><release version="0.1.1" date="2026-12-18"/><release version="0.1.0" date="2026-11-16"/></releases>
 </component>
